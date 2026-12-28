@@ -1,0 +1,2 @@
+.vscode/
+*.exegit rm -r --cached .vscode
