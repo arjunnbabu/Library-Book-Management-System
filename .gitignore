@@ -1,2 +1,1 @@
-.vscode/
-*.exegit rm -r --cached .vscode
+git rm --cached LibraryBook.exe
